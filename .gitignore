@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+shop.db
+.pytest_cache/
+*.db-journal
+*.sqlite3
