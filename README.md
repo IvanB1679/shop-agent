@@ -50,7 +50,7 @@ shop-agent/
 1. Клонировать репозиторий:
 
 ```bash
-git clone <ссылка-на-репозиторий>
+git clone https://github.com/IvanB1679/shop-agent
 cd shop-agent
 ```
 
